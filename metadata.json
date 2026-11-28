@@ -1,0 +1,6 @@
+{
+  "name": "Ulukah Nail Studio - Virar West",
+  "description": "Informational website for Ulukah Nail Studio in Agashi, Virar West offering nail extensions, custom nail art, gel paint, and manicures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
